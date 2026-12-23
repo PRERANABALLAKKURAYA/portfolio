@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prerana M B | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1c1d1d;--card:#050505;--ink:#fff;--soft:#b9b9b9;--red:#c1121f;--a:#c1121f;--b:#c1121f;--c:#c1121f;color-scheme:dark}
+:root.light{--bg:#f6f3f2;--card:#fff;--ink:#141414;--soft:#5c5757;color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,sans-serif;overflow-x:clip;transition:background .4s}
+h1,h2,h3{font-family:Alegreya,serif;line-height:1.08}a{color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:22px;justify-content:center;align-items:center;padding:12px;background:var(--bg);font-size:14px}
+nav a{text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+section{max-width:1040px;margin:auto;padding:90px 22px}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:clamp(2rem,6vw,3.6rem);margin-bottom:34px}
+.flip{display:inline-block;margin:18px 0;padding:10px 22px;border-radius:12px;background:var(--ink);color:var(--bg);font:800 clamp(1.4rem,4.5vw,2.6rem) Alegreya,serif;transform-origin:top;box-shadow:0 8px 0 var(--a)}
+.go{display:inline-block;margin:22px 14px 0 0;padding:12px 24px;border-radius:40px;background:var(--a);color:#12213a;font-weight:600;text-decoration:none;transition:transform .2s}.go:hover{transform:translateY(-4px) rotate(-2deg)}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.chip{position:relative;aspect-ratio:1;border-radius:18px;background:var(--card);border:3px solid var(--k);font:800 clamp(.95rem,3vw,1.8rem) Alegreya;transition:.35s}
+.chip:before{content:"";position:absolute;inset:14% -16px;z-index:-1;background:repeating-linear-gradient(var(--k) 0 6px,transparent 6px 22px)}
+.chip{isolation:isolate}.chip:hover,.chip[aria-pressed=true]{background:var(--k);color:#12213a;transform:translateY(-10px);box-shadow:0 0 50px -6px var(--k)}
+.p{position:sticky;top:70px;background:var(--card);border-radius:26px;border-top:8px solid var(--k);padding:30px;margin-bottom:60px;min-height:390px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;box-shadow:0 -12px 34px #0005}
+.p h3{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:10px}.p small{display:block;color:var(--soft);margin:12px 0;font-size:14px}
+.flow{align-self:center;list-style:none;padding:0;text-align:center;font-weight:600}
+.flow li{border:2px solid var(--k);border-radius:12px;padding:9px;animation:lit 3s infinite;animation-delay:calc(var(--i)*.75s)}
+.flow li+li{margin-top:26px;position:relative}.flow li+li:before{content:"↓";position:absolute;top:-28px;left:50%;color:var(--k)}
+@keyframes lit{0%,25%{background:var(--k);color:#12213a}30%,100%{background:transparent}}
+.time{display:grid;grid-template-columns:1fr 1fr;gap:30px}#year{position:sticky;top:30vh;align-self:start;font:800 clamp(3.5rem,13vw,9rem) Alegreya;color:var(--c)}
+.time article{min-height:45vh;opacity:.25;transition:.5s;transform:translateX(30px)}.time article.on{opacity:1;transform:none}
+.run{overflow:hidden;white-space:nowrap;font:800 2.4rem Alegreya;padding:18px 0;background:var(--b);color:#12213a;transform:rotate(-2deg)}.run div{display:inline-block;animation:run 28s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+@media(max-width:700px){.hero,.p,.time{grid-template-columns:1fr}.face{max-width:240px;order:-1;margin:auto}.chips{gap:24px}.p{position:static}#year{top:56px;background:var(--bg);z-index:2}nav{gap:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+h1,h2,h3{text-transform:uppercase}
+.hero{display:flex;justify-content:center;text-align:center}
+.flip{background:none;color:var(--ink);box-shadow:0 4px 0 var(--red);border-radius:0;text-transform:uppercase}
+.go{background:var(--red)!important;color:#fff;border-radius:2px}
+.chip{border-radius:4px}.chip:hover,.chip[aria-pressed=true],.flow li{color:var(--ink)}.chip:hover,.chip[aria-pressed=true]{color:#fff}
+.p{border-radius:4px;border-top-width:3px}.flow li{border-radius:2px}
+@keyframes lit{0%,25%{background:var(--red);color:#fff}30%,100%{background:transparent}}
+.run{background:var(--red);color:#fff;transform:none;font-size:1.7rem}#year{color:var(--red)}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--red);transform-origin:left;transform:scaleX(0);z-index:30}
+.pill{position:fixed;width:12px;height:34px;border-radius:9px;background:var(--red);opacity:.6;z-index:-1;animation:float 7s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-70px)}}
+#ring{position:fixed;top:-17px;left:-17px;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;pointer-events:none;z-index:40;transition:transform .15s ease-out;opacity:0}
+@media(hover:none){#ring{display:none}}
+@media(max-width:700px){.p{grid-template-columns:1fr}}
+.chip:before{display:none}.chip{aspect-ratio:auto;padding:30px 6px}.chips{gap:14px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;text-align:left}h1{font-size:clamp(3.6rem,10vw,7rem)}
+.term{background:#050505;color:#ddd;border:1px solid #333;border-top:28px solid var(--red);padding:24px;font:14px/2 ui-monospace,monospace;white-space:pre-wrap;box-shadow:18px 18px 0 #c1121f33}.term b{color:#ff5662}.term i{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+body{background-image:linear-gradient(#8881 1px,transparent 1px),linear-gradient(90deg,#8881 1px,transparent 1px);background-size:48px 48px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);text-align:center;padding:34px 10px;color:var(--soft)}.stats strong{display:block;font:800 clamp(2.2rem,6vw,4rem) Alegreya,serif;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:28px}
+.box{background:var(--card);padding:24px;border-left:3px solid var(--red);transition:transform .25s,box-shadow .25s}.box:hover{transform:translateY(-6px);box-shadow:0 14px 30px #c1121f44}.box h3{margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{border:1px solid #8886;padding:3px 12px;font-size:14px}.sub{margin:10px 0 14px}
+.p ul{padding-left:18px;margin-top:12px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;gap:20px}nav{gap:10px;font-size:12px}}
+h1{white-space:nowrap;font-size:clamp(2.3rem,6.2vw,4rem)}
+@media(min-width:860px){#wins .grid{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<div id="bar"></div><div id="ring"></div><i class="pill" style="left:5%;top:22%;animation-delay:-0s"></i><i class="pill" style="left:93%;top:16%;animation-delay:-1s;background:var(--ink);height:16px"></i><i class="pill" style="left:88%;top:70%;animation-delay:-2s"></i><i class="pill" style="left:10%;top:78%;animation-delay:-3s;background:var(--ink);height:16px"></i><i class="pill" style="left:76%;top:42%;animation-delay:-4s"></i>
+<nav><a href="#top">Home</a><a href="#skillset">Skills</a><a href="#work">Projects</a><a href="#wins">Wins</a><a href="#story">Journey</a><a href="#hello">Contact</a><button id="mode" aria-label="Switch light or dark">◐</button></nav>
+<section class="hero" id="top"><div>
+<p style="color:var(--soft)">Computer Science Engineering · SIT ’28</p>
+<h1>Prerana M B</h1><div class="flip" id="role">AI developer</div>
+<p>Computer Science undergraduate with a strong academic record and hands-on experience building intelligent software and embedded systems. I enjoy turning real-world problems into reliable, useful solutions, with a solid grounding in core computing and a habit of learning through hackathons and teamwork.</p>
+<a class="go" href="#work">See my projects</a><a class="go" href="#hello">Contact me</a></div>
+<pre class="term" aria-label="Profile summary"><b>prerana:~$</b> cat profile.yml
+degree: B.E. Computer Science
+cgpa: 9.9
+focus: [RAG, LLMs, full stack]
+hardware: [Arduino, sensors]
+clubs: [CORSIT Robotics, Photography]
+<b>prerana:~$</b> <i>▌</i></pre></section>
+<div class="stats"><div><strong data-n="9.9">9.9</strong>CGPA at SIT</div><div><strong data-n="98.5">98.5</strong>PUC percentage</div><div><strong data-n="98.2">98.2</strong>Class X percentage</div><div><strong data-n="8">8</strong>Projects shown here</div></div>
+<div class="run" aria-hidden="true"><div id="skills">C++ · Java · Python · JavaScript · React · Next.js · FastAPI · RAG · Neo4j · Docker · Arduino · </div></div>
+<section id="skillset"><h2>Technical skills</h2><div class="grid "><div class="box"><h3>Programming</h3><p class="tags"><span>C++</span><span>C</span><span>Java</span><span>Python</span><span>JavaScript</span></p></div><div class="box"><h3>Web</h3><p class="tags"><span>HTML</span><span>CSS</span><span>React.js</span><span>Next.js</span><span>FastAPI</span><span>REST APIs</span></p></div><div class="box"><h3>AI</h3><p class="tags"><span>RAG</span><span>LLMs</span><span>Hybrid retrieval</span><span>Groq / Llama</span></p></div><div class="box"><h3>Databases</h3><p class="tags"><span>Relational databases</span><span>MySQL</span><span>Neo4j</span><span>MongoDB (basics)</span></p></div><div class="box"><h3>Tools</h3><p class="tags"><span>Git</span><span>GitHub</span><span>Docker</span><span>Docker Compose</span><span>VS Code</span></p></div><div class="box"><h3>Embedded</h3><p class="tags"><span>Arduino</span><span>Sensor interfacing</span><span>Robotics systems</span></p></div></div><h3 class="sub">Core subjects</h3><p class="tags"><span>Data Structures</span><span>Operating Systems</span><span>Java</span><span>DevOps</span><span>Computer Organization</span><span>Embedded Systems</span></p></section><section id="work"><h2 id="type" aria-label="Turning ideas into working systems">Turning ideas into working systems</h2><p style="margin:-20px 0 34px;color:var(--soft)">Pick a chip to see those projects.</p><div class="chips" id="chips"></div></section>
+<section id="list" style="padding-top:0"></section>
+<section id="more"><h2>And there’s more</h2><div class="grid "><div class="box"><h3>Krishi AI</h3><p>Paddy disease risk heatmap demo for Smart India Hackathon, on simulated data.</p><a href="https://github.com/PRERANABALLAKKURAYA/Krishi_AI">GitHub repo</a></div><div class="box"><h3>DTMF transport monitor</h3><p>Urban transportation monitoring system, presented at the WRO Regional Championship.</p></div><div class="box"><h3>EcoNexus</h3><p>Data centre energy decision support on a simulated digital twin.</p><a href="https://github.com/PRERANABALLAKKURAYA/EcoNexus">GitHub repo</a></div></div><a class="go" href="https://github.com/PRERANABALLAKKURAYA?tab=repositories">Browse my GitHub</a></section><section id="wins"><h2>Hackathons and leadership</h2><div class="grid "><div class="box"><h3>ET AI Hackathon 2.0</h3><p>Presented AssetIQ at The Economic Times hackathon.</p></div><div class="box"><h3>Smart India Hackathon</h3><p>Qualified for the next round with Krishi AI.</p></div><div class="box"><h3>WIE Hackathon</h3><p>Team among the qualifiers for the final round.</p></div><div class="box"><h3>Singularity</h3><p>Participant in a 24-hour national-level hackathon at AJIET, Mangaluru, October 2026.</p></div><div class="box"><h3>Reverse Coding</h3><p>Finalist, Decoders Club, SIT.</p></div><div class="box"><h3>WRO Regionals</h3><p>Presented a DTMF-controlled transport system in Bengaluru.</p></div><div class="box"><h3>Leadership</h3><p>Treasurer of the Photography Club, CORSIT Robotics member, class representative and school pupil leader.</p></div><div class="box"><h3>Sport</h3><p>State-level karate and taekwondo.</p></div><div class="box"><h3>Languages</h3><p>English, Hindi and Kannada.</p></div></div></section><section id="story"><h2>The journey so far</h2><div class="time"><div id="year">2022</div><div>
+<article data-y="2022"><h3>Class X</h3><p>98.2% at Sharada Vidyanikethana Public School, Mangalore.</p></article>
+<article data-y="2024"><h3>PUC, then engineering</h3><p>98.5% at Expert PU College. Joined Computer Science at Siddaganga Institute of Technology.</p></article>
+<article data-y="2026"><h3>Third year</h3><p>Building AI, full-stack and embedded projects, with a 9.9 CGPA.</p></article><article data-y="2028"><h3>Graduation</h3><p>B.E. in Computer Science Engineering.</p></article></div></div></section>
+<section id="hello"><h2>Got an idea?<br><span style="color:var(--a)">Let’s build it.</span></h2>
+<a class="go" href="mailto:mbprerana29@gmail.com">Email me</a><a class="go" href="https://linkedin.com/in/prerana-m-b" style="background:var(--b)">LinkedIn</a><a class="go" href="https://github.com/PRERANABALLAKKURAYA" style="background:var(--c)">GitHub</a></section>
+<script>
+const G='https://github.com/PRERANABALLAKKURAYA/',K={AI:'var(--a)','Full Stack':'var(--b)',Hardware:'var(--c)'};
+const P=[
+['AI','BlueTwin AI','A digital twin prototype exploring marine biodiversity and coral heat stress, with a 3D globe and climate scenarios.','React, Three.js, FastAPI, PostGIS, XGBoost',G+'BLUETWIN','Ocean data|Feature grid|Richness models|3D globe'],
+['AI','RegIntel','A prototype that gathers pharma regulatory updates from seven authorities, with AI summaries and links to sources.','Next.js, FastAPI, FastEmbed, Groq',G+'REGINTEL','Authority sites|Scrapers|Semantic search|Sourced answer'],
+['AI','AssetIQ','Answers questions from industrial plant documents. Team of 4: I focused on ingestion and contributed significantly to the frontend.','React, FastAPI, Neo4j, ChromaDB','https://github.com/KanaVahini/AssetAI','Plant documents|Ingestion|Graph + vectors|Sourced answer'],
+['Hardware','Li-Fi link','Sends typed text between two Arduinos over a laser beam, using pulse duration to encode each character.','Arduino, laser, LDR, I2C LCD','','Typed text|Laser pulses|LDR sensor|LCD'],
+['Full Stack','LabLend','Lab equipment borrowing and inventory, with stock and fine rules enforced inside the database.','MySQL, Flask, JavaScript',G+'LabLend','Borrow request|Stored procedure|Triggers|Updated stock'],
+['Full Stack','Krishi AI','Smart India Hackathon demo showing paddy disease risk as a heatmap, using simulated data.','JavaScript, Plotly, Express',G+'Krishi_AI','Field zones|Risk values|Heatmap'],
+['Hardware','DTMF transport monitor','An urban transportation monitoring system controlled by DTMF, presented at the WRO Regional Championship.','DTMF, robotics','','Keypad tone|Decoder|Controller'],
+['AI','EcoNexus','Decision support for energy-efficient data centres on a simulated 6-rack digital twin.','Python, Streamlit, scikit-learn',G+'EcoNexus','Predict|Recommend|Simulate|Compare']];
+const H={'BlueTwin AI':['XGBoost and Random Forest with spatial and temporal validation','PostGIS, Neo4j and Qdrant data layers'],
+RegIntel:['Retrieval with a web-search fallback','Scheduled scrapers with duplicate removal'],
+AssetIQ:['OCR-based extraction from industrial documents','Hybrid RAG: vector search plus knowledge graph'],
+'Li-Fi link':['Custom pulse-duration encoding','Ambient-light calibration at startup'],
+LabLend:['Transactions and row locking for safe stock updates','Triggers and stored procedures enforce the rules']},FEATURED=Object.keys(H);
+const $=id=>document.getElementById(id);
+function show(f){$('list').innerHTML=P.filter((p,i)=>FEATURED.includes(p[1])&&(!f||p[0]==f)).map(([k,n,d,t,u,w])=>`<article class="p" style="--k:${K[k]}"><div><h3>${n}</h3><p>${d}</p><ul>${(H[n]||[]).map(x=>`<li>${x}</li>`).join('')}</ul><small>${t}</small>${u?`<a class="go" href="${u}">View on GitHub</a>`:''}</div><ol class="flow">${w.split('|').map((s,i)=>`<li style="--i:${i}">${s}</li>`).join('')}</ol></article>`).join('')}
+let on='';for(const k in K){const b=document.createElement('button');b.className='chip';b.style.setProperty('--k',K[k]);b.textContent=k;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{on=on==k?'':k;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.textContent==on));show(on);$('list').scrollIntoView();$('list').animate([{clipPath:'inset(0 50%)'},{clipPath:'inset(0 0)'}],500)};$('chips').append(b)}
+show();
+$('skills').innerHTML+=$('skills').innerHTML;
+const R=['AI developer','Full-stack builder','Embedded tinkerer','Problem solver'];let r=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{r=(r+1)%R.length;$('role').textContent=R[r];$('role').animate([{transform:'rotateX(-90deg)'},{transform:'none'}],{duration:500,easing:'cubic-bezier(.3,1.6,.5,1)'})},2200);
+$('mode').onclick=()=>document.documentElement.classList.toggle('light');
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('on',e.isIntersecting);if(e.isIntersecting)$('year').textContent=e.target.dataset.y}),{rootMargin:'-30% 0px -50%'});
+document.querySelectorAll('[data-y]').forEach(a=>io.observe(a));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+addEventListener('scroll',()=>$('bar').style.transform=`scaleX(${scrollY/(document.body.scrollHeight-innerHeight)})`,{passive:true});
+addEventListener('pointermove',e=>{$('ring').style.opacity=1;$('ring').style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+if(!still){const h=$('type'),t=h.textContent;new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();let i=0;h.style.minHeight=h.offsetHeight+'px';const id=setInterval(()=>{h.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(id)},55)}).observe(h)}
+</script></body></html>
